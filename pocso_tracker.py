@@ -23,12 +23,12 @@ from pypdf import PdfReader
 
 # Paste your 6 Google Alerts RSS feed URLs here:
 RSS_FEEDS = [
-    # "https://www.google.com/alerts/feeds/YOUR_ID/PMC_ENGLISH_ID",
-    # "https://www.google.com/alerts/feeds/YOUR_ID/PCMC_ENGLISH_ID",
-    # "https://www.google.com/alerts/feeds/YOUR_ID/PMC_PCMC_MARATHI_ID",
-    # "https://www.google.com/alerts/feeds/YOUR_ID/PUNE_COURT_ENGLISH_ID",
-    # "https://www.google.com/alerts/feeds/YOUR_ID/PUNE_COURT_MARATHI_ID",
-    # "https://www.google.com/alerts/feeds/YOUR_ID/INDIA_NATIONAL_ID",
+    "https://www.google.com/alerts/feeds/11037611264612859255/18316440959435166557",
+"https://www.google.com/alerts/feeds/11037611264612859255/8231833005063069961",
+"https://www.google.com/alerts/feeds/11037611264612859255/2453468832849799426",
+"https://www.google.com/alerts/feeds/11037611264612859255/2453468832849800490",
+"https://www.google.com/alerts/feeds/11037611264612859255/18112946137656450406",
+"https://www.google.com/alerts/feeds/11037611264612859255/4797516944980355837",
 ]
 
 MODEL_ID = "gemini-3.5-flash-lite"
