@@ -1,16 +1,16 @@
-name: POCSO News & Case Tracker
+name: Hourly Pune POCSO News Tracker
 
 on:
   schedule:
-    # Runs every 4 hours (UTC): 00:00, 04:00, 08:00, 12:00, 16:00, 20:00
-    - cron: '0 */4 * * *'
+    # Runs every hour at minute 0
+    - cron: '0 * * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  track-pocso-alerts:
+  track-pocso-news:
     runs-on: ubuntu-latest
 
     steps:
@@ -28,7 +28,6 @@ jobs:
 
       - name: Run POCSO Tracker
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python pocso_tracker.py
